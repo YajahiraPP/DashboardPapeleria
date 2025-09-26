@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Papelería Lupita</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>Dashboard de Análisis de Negocio - Papelería Lupita 📊</h1>
+        </header>
+        <main>
+            <div class="chart-container">
+                <h2>1. Tendencia de Ventas Diarias (Julio - Septiembre 2024)</h2>
+                <canvas id="salesTrendChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h2>2. Desempeño por Categoría de Productos</h2>
+                <canvas id="categoryPerformanceChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h2>3. Análisis de Márgenes de Ganancia por Producto</h2>
+                <canvas id="profitMarginChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h2>4. Comparación de Desempeño de Vendedores</h2>
+                <canvas id="employeePerformanceChart"></canvas>
+            </div>
+            <div class="table-container">
+                <h2>5. Alertas de Inventario: ¡Productos por Reordenar! 🚨</h2>
+                <table id="inventoryAlertsTable">
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Categoría</th>
+                            <th>Stock Actual</th>
+                            <th>Stock Mínimo</th>
+                            <th>Proveedor</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
